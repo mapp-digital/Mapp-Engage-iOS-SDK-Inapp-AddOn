@@ -3,6 +3,11 @@ Mapp SDK In-App Add-On
 
 This repository contains the Mapp Engage iOS SDK in-app messaging add-on.
 
+Requirements
+------------
+
+- iOS 16.0 or later
+
 Integration
 -----------
 

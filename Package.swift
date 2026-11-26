@@ -29,7 +29,8 @@ let package = Package(
                 "Sources/Mapp-Engage-iOS-SDK-Inapp-AddOn/Mapp_Engage_iOS_SDK_Inapp_AddOn.swift"
             ],
             resources: [
-                .copy("SDK/AppoxeeInappResources.bundle")
+                .copy("SDK/AppoxeeInappResources.bundle"),
+                .copy("SDK/MappSDKInappPrivacy.bundle")
             ]
         ),
         .target(

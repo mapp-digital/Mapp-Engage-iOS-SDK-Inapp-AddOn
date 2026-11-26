@@ -12,13 +12,13 @@ Pod::Spec.new do |s|
   s.author       = { "Mapp Digital" => "https://mapp.com/contact-us/" }
   s.source       = { :git => "https://github.com/MappCloud/MappSDKInapp.git", :tag => "#{s.version}" }
 
-  s.platform     = :ios, "10.0"
+  s.platform     = :ios, "16.0"
   s.requires_arc = true
   s.pod_target_xcconfig = { "DEFINES_MODULE" => "YES" }
 
   s.ios.vendored_frameworks = "SDK/AppoxeeInapp.xcframework"
   s.preserve_paths = "SDK/AppoxeeInapp.xcframework"
-  s.resources = "SDK/AppoxeeInappResources.bundle"
+  s.resources = "SDK/AppoxeeInappResources.bundle", "SDK/MappSDKInappPrivacy.bundle"
   s.ios.frameworks = "Security", "UIKit", "UserNotifications", "WebKit"
   s.libraries = "sqlite3"
 
